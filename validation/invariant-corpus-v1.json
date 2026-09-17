@@ -1,0 +1,11 @@
+{
+  "schema": "invariant-corpus-v1",
+  "claim_scope": "computational-integrity-only",
+  "cites": "giasonpooni/Construction-State-Estimator-for-BIM",
+  "invariants": [
+    {"id": "mcp.observe-first", "kind": "protocol", "statement": "observe before motion. token gates actuation."}
+  ],
+  "free_coordinates": [
+    {"id": "var.pose", "quantity": "axis", "needs": ["observe"]}
+  ]
+}
