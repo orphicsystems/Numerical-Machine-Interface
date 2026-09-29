@@ -1,24 +1,35 @@
 # CNC Machine MCP
 
-Open-source Model Context Protocol server for CNC machines. Observe-first, token-gated motion, works with Claude, Grok, and Codex.
+**Design scaffold for an observe-first, explicitly authorized CNC interface.**
 
-## Notation Systems and this adapter
+**Current status: documentation, an invariant-corpus record and its citation check. No executable MCP server, controller driver or qualified machine-motion interface is included in this checkout.** Earlier promotional wording described the intended direction, not demonstrated device or model-client support.
 
-**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting domain expertise and observations to bounded, inspectable work.** Its industrial domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+## Notation Systems
 
-CNC Machine MCP is a **machine-facing tool/command boundary**, not another general workbench. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) is the shared coordination plane, retaining NET / `net` / `ciw` identities. A future NET binding must preserve this adapter's observe-first behavior, exact job/token binding and independently authorized execution. A plan, agent, MCP connection or accepted simulation does not grant permission to move hardware.
+**Frontier Tooling and Instrumentation for Digital Futures.** We develop computational instruments and operational tooling connecting scientific methods, specialist computation and human expertise.
 
-The broader target is **expert input → reviewed specification → bounded work → candidate artifact → observation and verification → separately authorized release/dispatch and reconciliation**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed integrations. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a production-workflow reference, not machine qualification.
+[Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) is the existing workbench. A future CNC adapter belongs at the machine boundary, not inside a replacement general runtime. [State Ledger](https://github.com/giasonpooni/Notations-State-Ledger) retains governed evidence/release responsibilities; [FrameMapper](https://github.com/giasonpooni/Notations-FrameMapper-RunTime) retains its representation role.
 
-General expertise capture, dependency-aware rebuilding and containerized agent workers remain development targets unless independently implemented and tested. Logical containers and MCP are not OS isolation or machine-safety certification. This documentation changes no controller, command policy, permissions, licence or supported-device claim; it reports no new hardware tests. Measure accepted useful work together with human review, cost, rework and appropriate physical validation.
+Cartesian Graphics develops interactive worlds, simulation technology and digital IP. Its game-production experiments do not qualify a machine interface. Public-interest tooling and private creative work establish no new legal status or licence grant. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
-## Related project titles
+## Intended boundary
 
-[Notations Systems Terminal (NET / CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) is the existing scientific workbench and shared control plane.
-[Evidence and State Ledger (ESM)](https://github.com/giasonpooni/Evidence-and-State-Ledger) retains and governs industrial evidence and releases.
-[Geospatial Systems Compiler (GSC)](https://github.com/giasonpooni/Geospatial-Systems-Compiler), formerly Payload Terminal V0, is the representation and browser-inspection project.
+A supported adapter would expose explicit observation and command contracts, source/job binding, declared capabilities and separately authorized execution. These are design requirements, not installed features. An agent plan, accepted simulation, MCP connection or token check does not establish machine safety or permission to move hardware.
 
-These are navigation and responsibility references, not a claim that a CNC
-adapter is integrated or authorized. Project titles do not change command,
-controller, execution, evidence, or verification identities. Specialist repositories
-retain their own implementations and licences; NET does not absorb their authority.
+NET / `net` / `ciw`, evidence, operation, attempt and verification identities remain distinct. Existing corpus material is retained; this README installs no commands, drivers, isolation mechanism or telemetry collector.
+
+## Research profile
+
+**Question:** how can a machine-facing interface distinguish observation, proposed action, authorization and actual execution? Start with contract tests and simulated/no-motion cases; actual hardware requires a separately scoped integration and qualification process.
+
+Measure refusal behavior, identity binding and auditability before performance or autonomy. Software correctness, physical safety and production acceptance are different claims. CUDA and multilingual integration have no presumed benefit for this unimplemented boundary.
+
+[Shared research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+
+## Existing material
+
+- [Invariant-corpus citation](docs/invariant-corpus-cite-v1.md)
+- [Invariant-corpus record](validation/invariant-corpus-v1.json)
+- [Citation test](tests/test_corpus_cite.py)
+
+No runtime, test, controller, permission, licence, repository visibility or deployment is changed. Public visibility is not a new open-source licence. No hardware or runtime qualification was performed for this documentation update.
