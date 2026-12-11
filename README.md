@@ -1,4 +1,4 @@
-# CNC Machine MCP
+# Numerical Machine Interface
 
 **Design scaffold for an observe-first, explicitly authorized CNC interface.**
 
